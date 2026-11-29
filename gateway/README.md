@@ -2,7 +2,7 @@
 
 The same toy API gateway written twice, in **Java** and in **Go**, and a **Python** load test
 that sends both the same traffic and prints one table. It backs the Note
-[What an API gateway does to one request](https://najmushsaaquib.com/blog).
+[What an API gateway does to one request](https://najmushsaaquib.com/blog/what-an-api-gateway-does-to-one-request).
 
 Each gateway does four things to every request, in this order:
 
